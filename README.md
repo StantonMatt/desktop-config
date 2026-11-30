@@ -7,6 +7,7 @@ Desktop tweaks for KDE Plasma 6 on Wayland, developed on Kubuntu 26.04. Fork of 
 | [Screenshot](screenshot/) | Meta+Shift+S / Print freeze the screen and copy a dragged region. Clipboard stack: Ctrl+Alt+C copies and Ctrl+Alt+S screenshots onto a stack, Ctrl+Alt+V pastes it all (oldest first), Ctrl+Alt+X clears it. Ctrl+Alt can stay held throughout. |
 | [Mattux](mattux/) | Tray icon with the stack count. Its menu pastes or clears the stack and sets the new-stack-after-paste option, clipboard history, every shortcut above, and an on/off switch. |
 | [Portapapeles](clipboard-panel/) | Meta+V opens a clipboard history panel with text and image cards in a stable order. Choosing a card copies it; you paste with Ctrl+V. |
+| [Caps Lock](caps-lock-immediate/) | Caps Lock toggles on press for physical keyboards, with keyd crash recovery. |
 | [KWin rules](kwin/) | Keeps WhatsApp Companion in the tray only. |
 
 ## Install
