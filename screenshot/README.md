@@ -15,10 +15,10 @@ Install the dependencies, then clone and run the installer:
 
 ```sh
 sudo apt install git build-essential cmake pkg-config libwayland-dev libwayland-bin qt6-base-dev qt6-wayland libkf6guiaddons-dev liblayershellqtinterface-dev libkf6globalaccel-dev libkf6config-bin qdbus-qt6 libkf6service-bin kde-spectacle ydotool jq coreutils gawk sed grep perl util-linux systemd dbus-user-session
-git clone https://github.com/puigjoaco/desktop-config.git
+git clone https://github.com/puigjoaco/linux-desktop-mods.git
 sudo usermod -aG input "$USER"   # then log out and back in
 systemctl --user enable --now ydotool.service
-cd desktop-config/screenshot && ./install.sh
+cd linux-desktop-mods/screenshot && ./install.sh
 ```
 
 The clipboard stack reads held modifier keys from `/dev/input` and types copy/paste keys through `ydotoold`, which needs the `input` group for `/dev/uinput`. Log out and back in after adding the group, before starting the service.
@@ -65,7 +65,7 @@ The installer sets Plasma clipboard history (`klipperrc`, `[General]`) to `Ignor
 
 ## Install details and roll back
 
-Run these from this directory (`desktop-config/screenshot`). To reinstall or update:
+Run these from this directory (`linux-desktop-mods/screenshot`). To reinstall or update:
 
 ```sh
 ./install.sh

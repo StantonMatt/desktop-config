@@ -63,7 +63,7 @@ class MergeTest(unittest.TestCase):
                 caps.merge(text)
 
     def test_galaxybook_merger_coexistence(self):
-        # Same shape as galaxybook-linux/lib/keyd-merge.py's output, retained byte-for-byte.
+        # Same shape as galaxy-book-drivers-mods/lib/keyd-merge.py's output, retained byte-for-byte.
         old = config(binding='capslock = esc') + '\n' + F24
         self.assertEqual(caps.merge(old)[0], config() + '\n' + F24)
 

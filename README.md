@@ -1,4 +1,4 @@
-# desktop-config
+# linux-desktop-mods
 
 Desktop tweaks for KDE Plasma 6 on Wayland, developed on Kubuntu 26.04. Fork of [StantonMatt/desktop-config](https://github.com/StantonMatt/desktop-config). Each tweak lives in its own folder with its own installer and rollback.
 
@@ -16,8 +16,8 @@ Desktop tweaks for KDE Plasma 6 on Wayland, developed on Kubuntu 26.04. Fork of 
 sudo apt install git build-essential cmake pkg-config libwayland-dev libwayland-bin qt6-base-dev qt6-wayland libkf6guiaddons-dev liblayershellqtinterface-dev libkf6globalaccel-dev libkf6config-bin libkf6config-dev qdbus-qt6 libkf6service-bin kde-spectacle ydotool jq coreutils gawk sed grep perl util-linux systemd dbus-user-session libkf6statusnotifieritem-dev libkf6xmlgui-dev libkf6widgetsaddons-dev
 sudo usermod -aG input "$USER"   # then log out and back in
 systemctl --user enable --now ydotool.service
-git clone https://github.com/puigjoaco/desktop-config.git
-cd desktop-config
+git clone https://github.com/puigjoaco/linux-desktop-mods.git
+cd linux-desktop-mods
 ./screenshot/install.sh
 ./mattux/install.sh
 ```
@@ -27,7 +27,7 @@ The clipboard stack needs the `input` group (to see held keys and type copy/past
 ## Update
 
 ```sh
-cd desktop-config && git pull
+cd linux-desktop-mods && git pull
 ./screenshot/install.sh
 ./mattux/install.sh
 ```
