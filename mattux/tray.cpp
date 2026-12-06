@@ -176,7 +176,7 @@ void Tray::rebuildHistory() {
     // The group owns no actions; dispose of it with this menu generation.
     connect(history->actions().first(), &QObject::destroyed, sizes, &QObject::deleteLater);
     history->addSeparator();
-    auto *images = history->addAction(QStringLiteral("Include images"));
+    auto *images = history->addAction(QStringLiteral("Include images from other apps"));
     images->setCheckable(true); images->setChecked(!group.readEntry("IgnoreImages", false));
     connect(images, &QAction::triggered, history, [](bool checked) {
         KConfigGroup config(KSharedConfig::openConfig(QStringLiteral("klipperrc"), KConfig::SimpleConfig), QStringLiteral("General"));
